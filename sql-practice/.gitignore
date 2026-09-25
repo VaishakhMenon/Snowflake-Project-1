@@ -1,0 +1,4 @@
+# The database is a generated binary. Rebuild it with build_db.py.
+*.duckdb
+*.duckdb.wal
+*.tmp/
